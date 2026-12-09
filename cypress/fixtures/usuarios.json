@@ -1,0 +1,34 @@
+{
+  "usuarios": [
+    {
+      "name": "Camila Andrade Silva",
+      "email": "camila.andrade.qa01@teste.com.br",
+      "password": "Senha123456"
+    },
+    {
+      "name": "Lucas Mendes Ferreira",
+      "email": "lucas.mendes.qa02@teste.com.br",
+      "password": "Teste2026Senha"
+    },
+    {
+      "name": "Mariana Costa Oliveira",
+      "email": "mariana.costa.qa03@teste.com.br",
+      "password": "Adopet98765"
+    },
+    {
+      "name": "Rafael Souza Lima",
+      "email": "rafael.souza.qa04@teste.com.br",
+      "password": "Cypress2026Ok"
+    },
+    {
+      "name": "Beatriz Rocha Almeida",
+      "email": "beatriz.rocha.qa05@teste.com.br",
+      "password": "Qualidade123"
+    },
+    {
+      "name": "Thiago Martins Pereira",
+      "email": "thiago.martins.qa06@teste.com.br",
+      "password": "Automacao456"
+    }
+  ]
+}

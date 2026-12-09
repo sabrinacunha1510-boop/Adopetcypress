@@ -1,0 +1,16 @@
+# Dependências / Módulos do Node
+node_modules/
+
+# Relatórios e vídeos do Cypress que são gerados automaticamente
+cypress/downloads/
+cypress/screenshots/
+cypress/videos/
+cypress/results/
+
+# Variáveis de ambiente e segredos
+.env
+
+# Arquivos temporários e logs do sistema
+*.log
+.DS_Store
+cypress.env.json
